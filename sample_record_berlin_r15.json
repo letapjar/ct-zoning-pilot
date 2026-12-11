@@ -1,0 +1,369 @@
+{
+ "name": "Residence 15 Zone",
+ "abbreviation": "R-15",
+ "baseline_name": null,
+ "is_overlay": false,
+ "requires_zone_change": false,
+ "type": {
+  "value": "primarily_residential",
+  "status": "stated",
+  "detail": "single-family residential district; farms and listed institutional uses also permitted",
+  "cite": {
+   "where": "Section V.A.1",
+   "quote": "The single-family residential districts are intended to provide suitable areas for residential development"
+  }
+ },
+ "affordable_housing_district": {
+  "value": false,
+  "status": "stated",
+  "detail": "one-family housing permitted as of right without affordability rules",
+  "cite": {
+   "where": "Section V.A.2",
+   "quote": "The following uses shall be permitted in all single-family residential districts as a matter of right"
+  }
+ },
+ "elderly_housing_district": {
+  "value": false,
+  "status": "stated",
+  "detail": "one-family housing permitted as of right without age rules",
+  "cite": {
+   "where": "Section V.A.2",
+   "quote": "The following uses shall be permitted in all single-family residential districts as a matter of right"
+  }
+ },
+ "sewer_or_water_connection_required": {
+  "value": true,
+  "status": "stated",
+  "detail": "Required for housing for elderly persons (XI.Q.5).",
+  "cite": {
+   "where": "Section XI.Q.5",
+   "quote": "All residential buildings shall be connected to public sewer and public water."
+  }
+ },
+ "one_family": {
+  "treatment": {
+   "value": "allowed",
+   "status": "stated",
+   "detail": "As of right (V.A.2.a). Detached elderly housing also possible by special permit (XI.Q). Rear lots, OSS, DOSD and NAHD are not available in R-15.",
+   "cite": {
+    "where": "Section V.A.2 (item a, Single-family detached dwellings)",
+    "quote": "The following uses shall be permitted in all single-family residential districts as a matter of right"
+   }
+  },
+  "elderly_only": {
+   "value": false,
+   "status": "stated",
+   "detail": "no such restriction in the provision that permits this housing",
+   "cite": {
+    "where": "Section V.A.2",
+    "quote": "The following uses shall be permitted in all single-family residential districts as a matter of right"
+   }
+  },
+  "affordable_only": {
+   "value": false,
+   "status": "stated",
+   "detail": "no such restriction in the provision that permits this housing",
+   "cite": {
+    "where": "Section V.A.2",
+    "quote": "The following uses shall be permitted in all single-family residential districts as a matter of right"
+   }
+  },
+  "min_lot_area_sqft": {
+   "value": 15000,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Area (sq. ft.) | 86,000 | 43,000 | 21,000 | 15,000"
+   }
+  },
+  "min_frontage_ft": {
+   "value": 100,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Frontage | 250 | 150 | 125 | 100"
+   }
+  },
+  "front_setback_ft": {
+   "value": 35,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Front | 75 | 50 | 40 | 35"
+   }
+  },
+  "side_setback_ft": {
+   "value": 10,
+   "status": "stated",
+   "detail": "10 each side; total of two 25",
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Side (each one) | 50 | 30 | 20 | 10"
+   }
+  },
+  "rear_setback_ft": {
+   "value": 40,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Rear | 75 | 50 | 50 | 40"
+   }
+  },
+  "max_lot_coverage_pct": {
+   "value": null,
+   "status": "silent",
+   "detail": "schedule has no coverage row",
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": null
+   }
+  },
+  "max_height_ft": {
+   "value": 35,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Feet | 35 | 35 | 35 | 35"
+   }
+  },
+  "max_stories": {
+   "value": 2.5,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Stories | 2½ | 2½ | 2½ | 2½"
+   }
+  },
+  "max_density_units_per_acre": {
+   "value": null,
+   "status": "silent",
+   "detail": "no density row; OSS/DOSD/NAHD unit counts are tied to conventional yield or lot sizes",
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": null
+   }
+  },
+  "floor_area_ratio": {
+   "value": null,
+   "status": "silent",
+   "detail": null,
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": null
+   }
+  },
+  "parking_spaces_per_unit": {
+   "value": 2,
+   "status": "stated",
+   "detail": "plus 1 per guest sleeping room for roomers and boarders",
+   "cite": {
+    "where": "Section IX.B.5, table A (Residential Uses)",
+    "quote": "Single-family or two-family dwellings | 2 per dwelling unit, plus 1 per guest sleeping room for roomers and boarders"
+   }
+  }
+ },
+ "two_family": {
+  "treatment": {
+   "value": "public_hearing",
+   "status": "stated",
+   "detail": "Only path is 'Housing for elderly persons' by special permit and site plan (Section XI.Q): only if developed and operated by the Berlin Housing Authority, or by a private entity on land sold by the Town for the purpose; at least 50% of units affordable.",
+   "cite": {
+    "where": "Section V.A.3 (item i); Section XI.Q; Section XII.C.1",
+    "quote": "Housing for elderly, subject to the requirements of Section XI.Q."
+   }
+  },
+  "elderly_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "elderly persons as defined in C.G.S. 8-113a(m)",
+   "cite": {
+    "where": "Section XI.Q.2",
+    "quote": "shall be permitted for detached dwellings, semidetached dwellings and attached dwellings such as apartments, garden apartments and townhouses"
+   }
+  },
+  "affordable_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "at least 50% of units affordable; at least 25% at 60% of area median income",
+   "cite": {
+    "where": "Section XI.Q.3",
+    "quote": "a minimum of 50 percent of housing units shall be comprised of affordable housing units"
+   }
+  }
+ },
+ "three_family": {
+  "treatment": {
+   "value": "public_hearing",
+   "status": "stated",
+   "detail": "Only path is 'Housing for elderly persons' by special permit and site plan (Section XI.Q): only if developed and operated by the Berlin Housing Authority, or by a private entity on land sold by the Town for the purpose; at least 50% of units affordable.",
+   "cite": {
+    "where": "Section V.A.3 (item i); Section XI.Q; Section XII.C.1",
+    "quote": "Housing for elderly, subject to the requirements of Section XI.Q."
+   }
+  },
+  "elderly_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "elderly persons as defined in C.G.S. 8-113a(m)",
+   "cite": {
+    "where": "Section XI.Q.2",
+    "quote": "shall be permitted for detached dwellings, semidetached dwellings and attached dwellings such as apartments, garden apartments and townhouses"
+   }
+  },
+  "affordable_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "at least 50% of units affordable; at least 25% at 60% of area median income",
+   "cite": {
+    "where": "Section XI.Q.3",
+    "quote": "a minimum of 50 percent of housing units shall be comprised of affordable housing units"
+   }
+  }
+ },
+ "four_plus_family": {
+  "treatment": {
+   "value": "public_hearing",
+   "status": "stated",
+   "detail": "Only path is 'Housing for elderly persons' by special permit and site plan (Section XI.Q): only if developed and operated by the Berlin Housing Authority, or by a private entity on land sold by the Town for the purpose; at least 50% of units affordable.",
+   "cite": {
+    "where": "Section V.A.3 (item i); Section XI.Q; Section XII.C.1",
+    "quote": "Housing for elderly, subject to the requirements of Section XI.Q."
+   }
+  },
+  "elderly_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "elderly persons as defined in C.G.S. 8-113a(m)",
+   "cite": {
+    "where": "Section XI.Q.2",
+    "quote": "shall be permitted for detached dwellings, semidetached dwellings and attached dwellings such as apartments, garden apartments and townhouses"
+   }
+  },
+  "affordable_only": {
+   "value": true,
+   "status": "stated",
+   "detail": "at least 50% of units affordable; at least 25% at 60% of area median income",
+   "cite": {
+    "where": "Section XI.Q.3",
+    "quote": "a minimum of 50 percent of housing units shall be comprised of affordable housing units"
+   }
+  },
+  "min_lot_area_sqft": {
+   "value": 174240,
+   "status": "stated",
+   "detail": "4 acres per elderly housing site, converted to sq ft; applies to the development site, plus lot area per unit of 2,800/3,200/3,800 sq ft (efficiency/1BR/2BR) and 5,000 per accessory building (XI.Q.6). District schedule lot minimum: 15,000 sq ft.",
+   "cite": {
+    "where": "Section XI.Q.6",
+    "quote": "Each site shall have a minimum lot area of four acres."
+   }
+  },
+  "min_frontage_ft": {
+   "value": 100,
+   "status": "stated",
+   "detail": "district schedule value; Section XI.Q sets no frontage (requires access to an improved public road)",
+   "cite": {
+    "where": "Section V.A.10 (area and bulk schedule)",
+    "quote": "Frontage | 250 | 150 | 125 | 100"
+   }
+  },
+  "front_setback_ft": {
+   "value": 50,
+   "status": "stated",
+   "detail": "use-specific standard for elderly housing; the district schedule states 35 for all developments",
+   "cite": {
+    "where": "Section XI.Q.7",
+    "quote": "Setbacks for buildings and other structures shall be at least 50 feet from front and rear property lines."
+   }
+  },
+  "side_setback_ft": {
+   "value": 20,
+   "status": "stated",
+   "detail": "use-specific standard for elderly housing; the district schedule states 10 (each side) for all developments",
+   "cite": {
+    "where": "Section XI.Q.7",
+    "quote": "Side yards shall not be less than 20 feet."
+   }
+  },
+  "rear_setback_ft": {
+   "value": 50,
+   "status": "stated",
+   "detail": "use-specific standard for elderly housing; the district schedule states 40 for all developments",
+   "cite": {
+    "where": "Section XI.Q.7",
+    "quote": "Setbacks for buildings and other structures shall be at least 50 feet from front and rear property lines."
+   }
+  },
+  "max_lot_coverage_pct": {
+   "value": null,
+   "status": "silent",
+   "detail": "neither XI.Q nor the district schedule sets building coverage",
+   "cite": {
+    "where": "Section XI.Q; Section V.A.10 (area and bulk schedule)",
+    "quote": null
+   }
+  },
+  "max_height_ft": {
+   "value": 40,
+   "status": "stated",
+   "detail": "elderly housing: 40 ft or 3 stories, whichever is less, measured under the elderly-housing sentence of the Building height definition; district schedule states 35",
+   "cite": {
+    "where": "Section XI.Q.8",
+    "quote": "The maximum building height shall be 40 feet or 3 stories, whichever is less."
+   }
+  },
+  "max_stories": {
+   "value": 3,
+   "status": "stated",
+   "detail": "elderly housing; district schedule states 2½",
+   "cite": {
+    "where": "Section XI.Q.8",
+    "quote": "The maximum building height shall be 40 feet or 3 stories, whichever is less."
+   }
+  },
+  "max_density_units_per_acre": {
+   "value": null,
+   "status": "silent",
+   "detail": "lot area per unit is stated, not density",
+   "cite": {
+    "where": "Section XI.Q.6",
+    "quote": null
+   }
+  },
+  "floor_area_ratio": {
+   "value": null,
+   "status": "silent",
+   "detail": null,
+   "cite": {
+    "where": "Section XI.Q; Section V.A.10 (area and bulk schedule)",
+    "quote": null
+   }
+  },
+  "parking_spaces_per_unit": {
+   "value": 1.25,
+   "status": "stated",
+   "detail": null,
+   "cite": {
+    "where": "Section XI.Q.12",
+    "quote": "There shall be provided at least 1.25 parking spaces for each dwelling unit."
+   }
+  }
+ },
+ "accessory_dwelling_unit": {
+  "treatment": {
+   "value": "public_hearing",
+   "status": "stated",
+   "detail": "special permit from the Commission; unit inside the principal structure only; 400-700 sq ft; owner-occupied; occupants limited to two persons aged 55+ unless affordability covenant filed (XI.T.2)",
+   "cite": {
+    "where": "Section V.A.6 (item a); Section XI.T.2; Section XII.C.1",
+    "quote": "Accessory dwelling units, subject to the requirements of Section XI.T."
+   }
+  }
+ },
+ "note": "One-family by right; accessory dwelling unit only inside an existing single-family house more than five years old, by special permit, occupants 55+ unless an affordability covenant is filed (XI.T). Multi-unit housing reaches this district through elderly housing (XI.Q). Section XI.D (conversion of pre-1950 multistory industrial/educational buildings to residences by special permit) names no district; if it applies here, the elderly_only/affordable_only values recorded for multi-unit housing would be false. Four-plus dimensional values follow the elderly housing standards."
+}
